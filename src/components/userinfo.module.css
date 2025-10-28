@@ -1,0 +1,13 @@
+.form {
+  height: 300px;
+  width: 200px;
+  background-color: rgb(51, 162, 213);
+  margin: 5px;
+  text-align: center;
+  font-size: 25px;
+  border-radius: 25px;
+  color: white;
+  padding: 20px;
+font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
